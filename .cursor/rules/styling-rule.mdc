@@ -1,0 +1,7 @@
+---
+description: rules for styling the application
+alwaysApply: false
+---
+- use consistent styling across the app. keep it simple, but modern and aesthetic.
+- use tailwind whereever possible.
+- always make sure the styling is responsive.
